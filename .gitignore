@@ -1,0 +1,5 @@
+# 忽略预编译二进制 (这些是从原始 KSU 模块包提取的)
+system/lib/modules/*.ko
+
+# 但保留占位符，确保目录结构被 git 追踪
+!system/lib/modules/.gitkeep
